@@ -10,3 +10,9 @@
 -keep,allowoptimization class com.ibfavas.habitisle.HabitIsleWidgetReceiver { public <init>(); }
 -keep,allowoptimization class com.ibfavas.habitisle.ReminderReceiver { public <init>(); }
 -keep,allowoptimization class com.ibfavas.habitisle.ReminderBootReceiver { public <init>(); }
+
+# Room instantiates WorkDatabase_Impl by reflection when WorkManager starts
+# through Glance. Keep the generated database and DAO implementations.
+-keep class androidx.work.impl.WorkDatabase { *; }
+-keep class androidx.work.impl.WorkDatabase_Impl { *; }
+-keep class androidx.work.impl.model.*_Impl { *; }
