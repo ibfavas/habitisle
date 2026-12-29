@@ -1,0 +1,4 @@
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:gravity="center" android:background="#0E1319" android:textColor="#EEF1EE"
+    android:text="@string/widget_open" />

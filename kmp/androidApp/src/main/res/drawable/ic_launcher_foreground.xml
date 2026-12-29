@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="20.4"
+        android:translateY="19.9"
+        android:scaleX="0.168"
+        android:scaleY="0.168">
+
+        <!-- Warm Amber Sun Orb -->
+        <path
+            android:fillColor="#FFE8AD4D"
+            android:pathData="M200,39.5 A14.5,14.5 0 1,0 200,68.5 A14.5,14.5 0 1,0 200,39.5 Z" />
+
+        <!-- Rocky Floating Island Base -->
+        <path
+            android:fillColor="#FF948F84"
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="6.5"
+            android:strokeLineJoin="round"
+            android:strokeLineCap="round"
+            android:pathData="M46,228 C50,250 62,272 82,284 C94,292 108,308 128,318 C146,328 166,348 186,350 C208,352 226,336 246,326 C272,314 304,300 322,280 C338,262 350,246 354,228 Z" />
+        <path
+            android:fillColor="#FF757168"
+            android:pathData="M46,228 C50,250 62,272 82,284 C94,292 108,308 128,318 C134,304 126,284 114,270 C104,258 96,244 92,232 Z" />
+        <path
+            android:fillColor="#FF625E56"
+            android:pathData="M186,350 C172,332 174,308 192,296 C210,284 226,286 236,276 L246,326 C226,336 208,352 186,350 Z" />
+        <path
+            android:fillColor="#FF5C5851"
+            android:pathData="M294,298 C308,286 316,266 320,246 L354,228 C350,246 338,262 322,280 C314,288 304,294 294,298 Z" />
+        <path
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="5.5"
+            android:strokeLineCap="round"
+            android:pathData="M106,248 C110,272 122,290 140,302" />
+        <path
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:pathData="M298,250 C296,268 288,282 276,292" />
+        <path
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="6.5"
+            android:strokeLineJoin="round"
+            android:strokeLineCap="round"
+            android:pathData="M46,228 C50,250 62,272 82,284 C94,292 108,308 128,318 C146,328 166,348 186,350 C208,352 226,336 246,326 C272,314 304,300 322,280 C338,262 350,246 354,228" />
+
+        <!-- Back Center Forest Hill -->
+        <path
+            android:fillColor="#FF3E875B"
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="6.5"
+            android:strokeLineJoin="round"
+            android:pathData="M136,184 C148,150 174,114 198,112 C224,110 246,144 260,182 Z" />
+        <path
+            android:fillColor="#FF4F9F6E"
+            android:pathData="M152,178 C162,152 180,124 198,120 C210,118 218,134 220,156 C202,162 178,172 152,178 Z" />
+
+        <!-- Left Foliage Cluster -->
+        <path
+            android:fillColor="#FF4A9968"
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="6.5"
+            android:strokeLineJoin="round"
+            android:pathData="M54,214 C52,192 68,176 86,178 C88,152 114,134 140,142 C156,146 166,158 172,168 C188,164 202,174 200,192 L184,218 L54,218 Z" />
+        <path
+            android:fillColor="#FF69C589"
+            android:pathData="M88,178 C92,154 116,140 138,146 C152,150 160,160 164,170 C176,168 186,176 188,186 C164,178 146,184 134,174 C118,162 100,166 88,178 Z" />
+
+        <!-- Right Foliage Cluster -->
+        <path
+            android:fillColor="#FF489666"
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="6.5"
+            android:strokeLineJoin="round"
+            android:pathData="M218,194 C218,176 232,164 246,166 C254,148 276,142 294,152 C306,158 312,168 314,176 C332,176 346,190 344,214 L218,214 Z" />
+        <path
+            android:fillColor="#FF69C589"
+            android:pathData="M248,168 C256,152 276,146 292,156 C300,160 304,166 306,172 C288,166 276,174 266,170 C258,166 252,166 248,168 Z" />
+
+        <!-- Hero Sprout Leaf -->
+        <path
+            android:fillColor="#FF66C184"
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="6"
+            android:strokeLineJoin="round"
+            android:pathData="M222,174 C226,152 242,134 264,128 C262,152 248,168 224,178 Z" />
+        <path
+            android:fillColor="#FF6CC88B"
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="6.5"
+            android:strokeLineJoin="round"
+            android:pathData="M224,176 C192,166 178,136 182,98 C216,106 236,134 228,174 Z" />
+        <path
+            android:fillColor="#FF58B377"
+            android:pathData="M224,174 C212,146 198,122 185,102 C214,112 232,136 224,174 Z" />
+        <path
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="5.5"
+            android:strokeLineCap="round"
+            android:pathData="M224,174 C216,148 204,126 190,108" />
+
+        <!-- Meadow Top Terrace -->
+        <path
+            android:fillColor="#FF66C184"
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="6.5"
+            android:strokeLineJoin="round"
+            android:pathData="M38,224 C36,206 72,194 114,196 C148,198 178,190 200,186 C228,188 256,198 290,198 C332,198 364,206 362,224 C360,242 326,254 286,260 C256,266 226,276 196,274 C150,272 102,260 68,248 C48,240 39,234 38,224 Z" />
+        <path
+            android:fillColor="#B376CE93"
+            android:pathData="M52,222 C56,212 86,204 126,206 C140,207 152,214 148,226 C144,238 122,248 92,242 C66,237 50,230 52,222 Z" />
+        <path
+            android:fillColor="#9976CE93"
+            android:pathData="M264,214 C286,206 332,208 348,220 C350,230 326,242 294,246 C272,248 256,228 264,214 Z" />
+
+        <!-- Meadow Grass Tufts -->
+        <path
+            android:fillColor="#FF66C184"
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="5.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M88,224 C82,212 76,202 74,196 C84,200 92,208 96,218 C98,206 104,196 112,192 C110,202 108,212 106,222 C112,214 118,208 124,206 C120,214 116,220 112,226" />
+        <path
+            android:fillColor="#FF66C184"
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="5.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M276,224 C272,214 268,206 266,200 C274,204 280,210 284,218 C288,204 296,194 306,190 C304,202 300,212 298,222 C306,214 314,210 320,208 C316,216 310,222 304,226" />
+
+        <!-- Winding Turquoise River & Waterfall -->
+        <path
+            android:fillColor="#FF47C4DA"
+            android:strokeColor="#FF11181F"
+            android:strokeWidth="6.5"
+            android:strokeLineJoin="round"
+            android:strokeLineCap="round"
+            android:pathData="M218,184 C192,188 166,198 164,214 C162,230 198,238 224,248 C246,256 260,268 264,290 L266,350 C266,364 250,368 240,366 C234,364 232,356 232,346 L230,288 C228,268 214,256 188,248 C156,238 134,226 138,208 C142,190 174,180 206,178 Z" />
+        <path
+            android:strokeColor="#FF8CE8F7"
+            android:strokeWidth="7"
+            android:strokeLineCap="round"
+            android:pathData="M206,184 C182,188 152,198 150,212 C148,226 182,236 208,246 C234,256 246,268 248,290 L250,344" />
+        <path
+            android:strokeColor="#FF2C9FB5"
+            android:strokeWidth="4.5"
+            android:strokeLineCap="round"
+            android:pathData="M239,278 L241,334" />
+        <path
+            android:strokeColor="#FFBDF3FC"
+            android:strokeWidth="4"
+            android:strokeLineCap="round"
+            android:pathData="M256,286 L258,326" />
+    </group>
+</vector>

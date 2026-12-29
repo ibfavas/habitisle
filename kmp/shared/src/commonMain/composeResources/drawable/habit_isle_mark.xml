@@ -1,0 +1,69 @@
+<!-- Vector conversion of habitisle-mark.svg. Preserve the artwork's original viewBox and transform. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="512dp" android:height="512dp"
+    android:viewportWidth="512" android:viewportHeight="512">
+    <group android:translateX="36" android:translateY="32" android:scaleX="1.10" android:scaleY="1.10">
+        <path android:fillColor="#E8AD4D"
+            android:pathData="M200,39.5 A14.5,14.5 0 1,0 200,68.5 A14.5,14.5 0 1,0 200,39.5 Z" />
+        <!-- cliff-base -->
+        <path android:fillColor="#948F84" android:strokeColor="#11181F" android:strokeWidth="6.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M 46 228 C 50 250, 62 272, 82 284 C 94 292, 108 308, 128 318 C 146 328, 166 348, 186 350 C 208 352, 226 336, 246 326 C 272 314, 304 300, 322 280 C 338 262, 350 246, 354 228 Z" />
+        <path android:fillColor="#757168"
+            android:pathData="M 46 228 C 50 250, 62 272, 82 284 C 94 292, 108 308, 128 318 C 134 304, 126 284, 114 270 C 104 258, 96 244, 92 232 Z" />
+        <path android:fillColor="#625E56"
+            android:pathData="M 186 350 C 172 332, 174 308, 192 296 C 210 284, 226 286, 236 276 L 246 326 C 226 336, 208 352, 186 350 Z" />
+        <path android:fillColor="#5C5851"
+            android:pathData="M 294 298 C 308 286, 316 266, 320 246 L 354 228 C 350 246, 338 262, 322 280 C 314 288, 304 294, 294 298 Z" />
+        <path android:strokeColor="#11181F" android:strokeWidth="5.5" android:strokeLineCap="round"
+            android:pathData="M 106 248 C 110 272, 122 290, 140 302" />
+        <path android:strokeColor="#11181F" android:strokeWidth="5" android:strokeLineCap="round"
+            android:pathData="M 298 250 C 296 268, 288 282, 276 292" />
+        <path android:strokeColor="#11181F" android:strokeWidth="6.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M 46 228 C 50 250, 62 272, 82 284 C 94 292, 108 308, 128 318 C 146 328, 166 348, 186 350 C 208 352, 226 336, 246 326 C 272 314, 304 300, 322 280 C 338 262, 350 246, 354 228" />
+        <!-- back-hill -->
+        <path android:fillColor="#3E875B" android:strokeColor="#11181F" android:strokeWidth="6.5" android:strokeLineJoin="round"
+            android:pathData="M 136 184 C 148 150, 174 114, 198 112 C 224 110, 246 144, 260 182 Z" />
+        <path android:fillColor="#4F9F6E"
+            android:pathData="M 152 178 C 162 152, 180 124, 198 120 C 210 118, 218 134, 220 156 C 202 162, 178 172, 152 178 Z" />
+        <!-- left-foliage -->
+        <path android:fillColor="#4A9968" android:strokeColor="#11181F" android:strokeWidth="6.5" android:strokeLineJoin="round"
+            android:pathData="M 54 214 C 52 192, 68 176, 86 178 C 88 152, 114 134, 140 142 C 156 146, 166 158, 172 168 C 188 164, 202 174, 200 192 L 184 218 L 54 218 Z" />
+        <path android:fillColor="#69C589"
+            android:pathData="M 88 178 C 92 154, 116 140, 138 146 C 152 150, 160 160, 164 170 C 176 168, 186 176, 188 186 C 164 178, 146 184, 134 174 C 118 162, 100 166, 88 178 Z" />
+        <!-- right-foliage -->
+        <path android:fillColor="#489666" android:strokeColor="#11181F" android:strokeWidth="6.5" android:strokeLineJoin="round"
+            android:pathData="M 218 194 C 218 176, 232 164, 246 166 C 254 148, 276 142, 294 152 C 306 158, 312 168, 314 176 C 332 176, 346 190, 344 214 L 218 214 Z" />
+        <path android:fillColor="#69C589"
+            android:pathData="M 248 168 C 256 152, 276 146, 292 156 C 300 160, 304 166, 306 172 C 288 166, 276 174, 266 170 C 258 166, 252 166, 248 168 Z" />
+        <!-- hero-sprout -->
+        <path android:fillColor="#66C184" android:strokeColor="#11181F" android:strokeWidth="6" android:strokeLineJoin="round"
+            android:pathData="M 222 174 C 226 152, 242 134, 264 128 C 262 152, 248 168, 224 178 Z" />
+        <path android:fillColor="#6CC88B" android:strokeColor="#11181F" android:strokeWidth="6.5" android:strokeLineJoin="round"
+            android:pathData="M 224 176 C 192 166, 178 136, 182 98 C 216 106, 236 134, 228 174 Z" />
+        <path android:fillColor="#58B377"
+            android:pathData="M 224 174 C 212 146, 198 122, 185 102 C 214 112, 232 136, 224 174 Z" />
+        <path android:strokeColor="#11181F" android:strokeWidth="5.5" android:strokeLineCap="round"
+            android:pathData="M 224 174 C 216 148, 204 126, 190 108" />
+        <!-- meadow-top -->
+        <path android:fillColor="#66C184" android:strokeColor="#11181F" android:strokeWidth="6.5" android:strokeLineJoin="round"
+            android:pathData="M 38 224 C 36 206, 72 194, 114 196 C 148 198, 178 190, 200 186 C 228 188, 256 198, 290 198 C 332 198, 364 206, 362 224 C 360 242, 326 254, 286 260 C 256 266, 226 276, 196 274 C 150 272, 102 260, 68 248 C 48 240, 39 234, 38 224 Z" />
+        <path android:fillColor="#76CE93" android:fillAlpha="0.7"
+            android:pathData="M 52 222 C 56 212, 86 204, 126 206 C 140 207, 152 214, 148 226 C 144 238, 122 248, 92 242 C 66 237, 50 230, 52 222 Z" />
+        <path android:fillColor="#76CE93" android:fillAlpha="0.6"
+            android:pathData="M 264 214 C 286 206, 332 208, 348 220 C 350 230, 326 242, 294 246 C 272 248, 256 228, 264 214 Z" />
+        <!-- grass-tufts -->
+        <path android:fillColor="#66C184" android:strokeColor="#11181F" android:strokeWidth="5.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M 88 224 C 82 212, 76 202, 74 196 C 84 200, 92 208, 96 218 C 98 206, 104 196, 112 192 C 110 202, 108 212, 106 222 C 112 214, 118 208, 124 206 C 120 214, 116 220, 112 226" />
+        <path android:fillColor="#66C184" android:strokeColor="#11181F" android:strokeWidth="5.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M 276 224 C 272 214, 268 206, 266 200 C 274 204, 280 210, 284 218 C 288 204, 296 194, 306 190 C 304 202, 300 212, 298 222 C 306 214, 314 210, 320 208 C 316 216, 310 222, 304 226" />
+        <!-- river-waterfall -->
+        <path android:fillColor="#47C4DA" android:strokeColor="#11181F" android:strokeWidth="6.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M 218 184 C 192 188, 166 198, 164 214 C 162 230, 198 238, 224 248 C 246 256, 260 268, 264 290 L 266 350 C 266 364, 250 368, 240 366 C 234 364, 232 356, 232 346 L 230 288 C 228 268, 214 256, 188 248 C 156 238, 134 226, 138 208 C 142 190, 174 180, 206 178 Z" />
+        <path android:strokeColor="#8CE8F7" android:strokeWidth="7" android:strokeLineCap="round"
+            android:pathData="M 206 184 C 182 188, 152 198, 150 212 C 148 226, 182 236, 208 246 C 234 256, 246 268, 248 290 L 250 344" />
+        <path android:strokeColor="#2C9FB5" android:strokeWidth="4.5" android:strokeLineCap="round"
+            android:pathData="M 239 278 L 241 334" />
+        <path android:strokeColor="#BDF3FC" android:strokeWidth="4" android:strokeLineCap="round"
+            android:pathData="M 256 286 L 258 326" />
+    </group>
+</vector>
