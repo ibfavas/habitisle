@@ -28,7 +28,7 @@ Everything is free. There is no paid tier and nothing is locked.
 
 ## Download
 
-Get the Android APK from the [v1.0.0 release](https://github.com/ibfavas/habitisle/releases/tag/v1.0.1).
+Get the Android APK from the [v1.0.1.release](https://github.com/ibfavas/habitisle/releases/tag/v1.0.1).
 
 ## Run it yourself
 
