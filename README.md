@@ -2,7 +2,7 @@
 
 HabitIsle turns a daily habit into a small island. Check in for the day and a new tile grows on it. Miss a day and that tile stays bare, so the island shows your actual history, good stretches and gaps alike.
 
-<!-- Brag video: upload the video here through GitHub and replace this comment. -->
+https://github.com/user-attachments/assets/dbb08330-5a3d-4ecb-8c35-2896f023d93a
 
 ## Screenshots
 
